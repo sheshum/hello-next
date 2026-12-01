@@ -1,0 +1,15 @@
+{
+  "name": "pilot-ai-factory",
+  "owner": "Vladimir Sesum",
+  "metadata": {
+    "description": "Marketplace for Pilot repo plugins"
+  },
+  "plugins": [
+    {
+      "name": "pilot-ai-factory",
+      "description": "Skill-first SDLC orchestrator for coding agents",
+      "source": "./packages/pilot-ai-factory",
+      "category": "development"
+    }
+  ]
+}
