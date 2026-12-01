@@ -1,0 +1,2 @@
+# cmd.exe, sh and bash all read these files; CRLF would break the shell side.
+* text eol=lf

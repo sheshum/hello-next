@@ -1,0 +1,3 @@
+#!/bin/sh
+# Placeholder script for testing run-script.cmd.
+echo "sdlc-echo: placeholder script ran successfully"
