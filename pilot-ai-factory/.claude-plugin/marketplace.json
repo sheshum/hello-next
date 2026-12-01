@@ -1,6 +1,9 @@
 {
   "name": "pilot-ai-factory",
-  "owner": "Vladimir Sesum",
+  "owner": {
+    "name": "Vladimir Sesum",
+    "email": "vladimir.sesum@gmail.com"
+  },
   "metadata": {
     "description": "Marketplace for Pilot repo plugins"
   },
