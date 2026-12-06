@@ -1,8 +1,0 @@
-{
-  "name": "pilot-ai-factory",
-  "version": "0.1.0",
-  "description": "Skill-first SDLC orchestrator for coding agents",
-  "author": {
-    "name": "Vladimir Sesum"
-  }
-}
